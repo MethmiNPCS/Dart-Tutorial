@@ -30,8 +30,11 @@ void main(){
 
     // remove with conditions
     List<int> numbers = [1, 2, 3, 4, 5, 6, 7, 8, 9];
+    numbers.removeWhere((n) => n % 2 == 1);
+    print("After removing even numbers: $numbers");
 
-
-
+    // Clear the list
+    names.clear();
+    print("After clearing the list: $names");
 
 }
