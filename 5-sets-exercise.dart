@@ -82,10 +82,13 @@ void main() {
   // ==============================
 
   // 17. Clear the students set.
+  students.clear();
 
   // 18. Print the students set after clearing.
+  print("Student Set AFTER clearing: $students");
 
   // 19. Print the current number of students.
+  print("Current number of students: ${students.length}");
 
 
   // ==============================
