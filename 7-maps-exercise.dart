@@ -1,0 +1,98 @@
+
+void main() {
+
+  // Exercise 03 - Employee Information Management System
+  // Topic: Dart Maps
+
+  // ==============================
+  // Part 1 - Create and Display
+  // ==============================
+
+  // 1. Create a Map<String, String> named employees.
+
+  // 2. Add the following employee details:
+  // employeeId : EMP001
+  // name       : Kavindu
+  // age        : 26
+  // department : IT
+  // position   : Software Engineer
+  // city       : Colombo
+
+  // 3. Print the complete employee map.
+
+  // 4. Print the employee's name using its key.
+
+  // 5. Print the employee's department using its key.
+
+
+  // ==============================
+  // Part 2 - Update Information
+  // ==============================
+
+  // 6. Update the employee's age to 27.
+
+  // 7. Change the department from IT to Software Development.
+
+  // 8. Change the city from Colombo to Kandy.
+
+  // 9. Print the updated employee details.
+
+
+  // ==============================
+  // Part 3 - Add New Information
+  // ==============================
+
+  // 10. Add a new entry:
+  // email : kavindu@gmail.com
+
+  // 11. Add these three entries at once:
+  // phone       : 0771234567
+  // experience  : 3 years
+  // salary      : 150000
+
+  // 12. Print the updated employee map.
+
+
+  // ==============================
+  // Part 4 - Remove Information
+  // ==============================
+
+  // 13. Remove the employee's phone number using remove().
+
+  // 14. Print the map after removing the phone number.
+
+  // 15. Remove all entries whose keys start with the letter 'e'
+  //     using removeWhere().
+
+  // 16. Print the map after conditional removal.
+
+
+  // ==============================
+  // Part 5 - Access and Display
+  // ==============================
+
+  // 17. Print the employee's name.
+
+  // 18. Print the employee's position.
+
+  // 19. Print the employee's current city.
+
+  // 20. Print the total number of entries in the map.
+
+
+  // ==============================
+  // Part 6 - Challenge Questions
+  // ==============================
+
+  // 21. What happens if you add a value using a key
+  //     that already exists?
+
+  // 22. Can two different keys have the same value?
+
+  // 23. What happens if you try to access a key
+  //     that doesn't exist?
+
+  // 24. What is the difference between remove()
+  //     and removeWhere()?
+
+}
