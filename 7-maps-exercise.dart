@@ -19,6 +19,15 @@ void main() {
   // position   : Software Engineer
   // city       : Colombo
 
+  employees ={
+    "employeeId" : "EMP001",
+    "name" : "Kavindu",
+    "age" : "26",
+    "department" : "IT",
+    "position" : "Software Engineer",
+    "city" : "Colombo"
+  };
+
   // 3. Print the complete employee map.
 
   // 4. Print the employee's name using its key.
