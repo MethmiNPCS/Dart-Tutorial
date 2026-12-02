@@ -37,10 +37,13 @@ void main(){
     print("Set Intersection: $commonValues");
 
     // Set Diffrence
-    Set <int> in_A_notin_B = setA.difference(setB);
-    Set <int> in_B_notin_A = setB.difference(setA);
 
+    //Difference (A - B)
+    Set <int> in_A_notin_B = setA.difference(setB);
     print("Elemnts in set A but not in Set B: $in_A_notin_B");
+
+    // Difference (B - A)
+    Set <int> in_B_notin_A = setB.difference(setA);
     print("Elements in set B but not in set A: $in_B_notin_A");
 
 }
