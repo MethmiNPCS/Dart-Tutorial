@@ -60,16 +60,21 @@ void main() {
   // ==============================
 
   // Create two integer sets:
-  // Set A = {1, 2, 3, 4, 5}
-  // Set B = {4, 5, 6, 7, 8}
+  Set A = {1, 2, 3, 4, 5};
+  Set B = {4, 5, 6, 7, 8};
 
   // 13. Find the Union of courseA and courseB.
+  print("Union: ${A.union(B)}");
 
   // 14. Find the Intersection of both sets.
+  print("Intersection: ${A.intersection(B)}");
 
   // 15. Find elements in courseA but not in courseB.
+  print("A - B : ${A.difference(B)}");
+
 
   // 16. Find elements in courseB but not in courseA.
+  print("B - A: ${B.difference(A)}");
 
 
   // ==============================
