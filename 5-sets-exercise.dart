@@ -9,13 +9,18 @@ void main() {
   // ==============================
 
   // 1. Create a Set<String> named students.
+    Set <String> students = {};
+
 
   // 2. Add these initial students:
   // Kasun, Nimal, Amali, Tharushi, Dinesh
+  students = {"Kasun", "Nimal", "Amali", "Tharushi", "Dinesh"};
 
   // 3. Print the complete student set.
+  print("Cttent student list: $students");
 
   // 4. Print the total number of students.
+  print("Length of the student List: ${students.length}");
 
 
   // ==============================
@@ -23,28 +28,32 @@ void main() {
   // ==============================
 
   // 5. Add one new student: Kavindu.
+  students.add("Kavindu");
+  print("After adding Kavindu: $students");
 
   // 6. Add three more students at once:
   // Sahan, Piumi, Ravindu.
+  students.addAll({"Sahan", "Piumi", "Ravindu"});
+  print("After adding Sahan, Piumi, Ravindu: $students");
 
   // 7. Try adding Kasun again.
-
-  // 8. Print the updated student set.
-
+  students.add("Kasun");
+  print("After adding Kasun AGAIN: $students");
 
   // ==============================
   // Part 3 - Remove Students
   // ==============================
 
   // 9. Remove Dinesh from the set.
+  students.remove("Dinesh");
+  print("After removing Dinesh: $students");
 
-  // 10. Remove multiple students at once:
-  // Nimal, Amali.
-
-  // 11. Print the updated student set.
-
+  // 10. Remove multiple students at once Nimal, Amali.
+  students.removeAll({"Nimal", "Amali"});
+  print("After removing Nimal and Amali: $students");
+ 
   // 12. Check whether Tharushi exists using contains().
-
+  print("Tharushi in the SET = ${students.contains("Tharushi")}");
 
   // ==============================
   // Part 4 - Set Operations
