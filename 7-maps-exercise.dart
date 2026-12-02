@@ -9,7 +9,7 @@ void main() {
   // ==============================
 
   // 1. Create a Map<String, String> named employees.
-  Map <String, String> employees = {};
+  Map <String, String> employee = {};
 
   // 2. Add the following employee details:
   // employeeId : EMP001
@@ -19,7 +19,7 @@ void main() {
   // position   : Software Engineer
   // city       : Colombo
 
-  employees ={
+  employee ={
     "employeeId" : "EMP001",
     "name" : "Kavindu",
     "age" : "26",
@@ -29,13 +29,13 @@ void main() {
   };
 
   // 3. Print the complete employee map.
-  print(employees);
+  print(employee);
 
   // 4. Print the employee's name using its key.
-  print("Employee name: ${employees["name"]}");
+  print("Employee name: ${employee["name"]}");
 
   // 5. Print the employee's department using its key.
-  print("Employee department: ${employees["department"]}");
+  print("Employee department: ${employee["department"]}");
 
 
   // ==============================
@@ -43,13 +43,16 @@ void main() {
   // ==============================
 
   // 6. Update the employee's age to 27.
+  employee["age"] = "27";
 
   // 7. Change the department from IT to Software Development.
+  employee["department"] = "Software Developemt";
 
   // 8. Change the city from Colombo to Kandy.
+  employee["city"] = "Kandy";
 
   // 9. Print the updated employee details.
-
+  print(employee);
 
   // ==============================
   // Part 3 - Add New Information
