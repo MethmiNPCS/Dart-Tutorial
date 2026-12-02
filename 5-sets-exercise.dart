@@ -96,12 +96,15 @@ void main() {
   // ==============================
 
   // 20. What happens when you add a duplicate element to a Set?
+  // -- Sets do not add duplicate values
 
   // 21. What is the difference between a List and a Set?
+  // -- List keeps duplicated values while sets only store unique values
 
   // 22. Does remove() give an error if the element doesn't exist?
+  // -- No. It will give false
 
   // 23. Can a Set contain duplicate values?
-
+  // -- No
 
 }
