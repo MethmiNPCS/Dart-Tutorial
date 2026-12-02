@@ -9,6 +9,7 @@ void main() {
   // ==============================
 
   // 1. Create a Map<String, String> named employees.
+  Map <String, String> employees = {};
 
   // 2. Add the following employee details:
   // employeeId : EMP001
