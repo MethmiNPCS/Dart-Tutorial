@@ -77,13 +77,17 @@ void main() {
   // ==============================
 
   // 13. Remove the employee's phone number using remove().
+  employee.remove("phone");
 
   // 14. Print the map after removing the phone number.
+  print("After removing the phone number: ${employee}");
 
-  // 15. Remove all entries whose keys start with the letter 'e'
-  //     using removeWhere().
+  // 15. Remove all entries whose keys start with the letter 'e' using removeWhere().
+  employee.removeWhere((k, v) => k.startsWith('e'));
+  
 
   // 16. Print the map after conditional removal.
+  print(employee);
 
 
   // ==============================
