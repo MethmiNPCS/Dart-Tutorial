@@ -60,13 +60,16 @@ void main() {
 
   // 10. Add a new entry:
   // email : kavindu@gmail.com
+  employee.addAll({"email" : "kavindu@gmail.com"});
 
   // 11. Add these three entries at once:
   // phone       : 0771234567
   // experience  : 3 years
   // salary      : 150000
+  employee.addAll({"phone" : "0771234567", "expirience" : "3 years", "salary" : "150000"});
 
   // 12. Print the updated employee map.
+  print(employee);
 
 
   // ==============================
