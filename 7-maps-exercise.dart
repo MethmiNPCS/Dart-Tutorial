@@ -29,10 +29,13 @@ void main() {
   };
 
   // 3. Print the complete employee map.
+  print(employees);
 
   // 4. Print the employee's name using its key.
+  print("Employee name: ${employees["name"]}");
 
   // 5. Print the employee's department using its key.
+  print("Employee department: ${employees["department"]}");
 
 
   // ==============================
