@@ -95,27 +95,33 @@ void main() {
   // ==============================
 
   // 17. Print the employee's name.
+  print("Employee name: ${employee["name"]}");
 
   // 18. Print the employee's position.
+  print("Employee's position: ${employee["position"]}");
 
   // 19. Print the employee's current city.
+  print("Employee's current city: ${employee["city"]}");
 
   // 20. Print the total number of entries in the map.
+  print("Total entries: ${employee.length}");
 
 
   // ==============================
   // Part 6 - Challenge Questions
   // ==============================
 
-  // 21. What happens if you add a value using a key
-  //     that already exists?
+  // 21. What happens if you add a value using a key that already exists?
+  // -- It will replace the value with the latest one
 
   // 22. Can two different keys have the same value?
+  // -- Yes
 
-  // 23. What happens if you try to access a key
-  //     that doesn't exist?
+  // 23. What happens if you try to access a key that doesn't exist?
+  print(employee["nonexist"]);
+  // -- Will return null
 
-  // 24. What is the difference between remove()
-  //     and removeWhere()?
+  // 24. What is the difference between remove() and removeWhere()?
+  // remove(key) removes one entry using its key. removeWhere((key, value) => condition) removes every entry that satisfies the given condition.
 
 }
