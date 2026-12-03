@@ -35,7 +35,6 @@ void main (){
     1. a / b
     2. a ~/ b
     3. a % b
-    Also print the data type of each result using runtimeType.
     */
 
     print("----Exercise 02----");
@@ -55,7 +54,15 @@ void main (){
     3. Print an appropriate message.
     */
 
-
+    print("----Exercise 03----");
+    int number = 13;
+    if(number % 2 == 1){
+        print("odd");
+    }
+    else{
+         print("even");
+    }
+       
 
 
 
