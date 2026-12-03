@@ -38,7 +38,22 @@ void main (){
     Also print the data type of each result using runtimeType.
     */
 
-    
+    print("----Exercise 02----");
+
+    int a = 17;
+    int b = 4;
+
+    print("a / b = ${a / b}");
+    print("a ~/ b = ${a ~/ b}");
+    print("a % b = ${a % b}");
+
+    /*
+    Exercise 03 – Even or Odd
+    Create an integer variable named number.
+    1. Assign any number to it.
+    2. Use the modulus operator to check whether it is even or odd.
+    3. Print an appropriate message.
+    */
 
 
 
