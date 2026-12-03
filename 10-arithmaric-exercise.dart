@@ -62,8 +62,34 @@ void main (){
     else{
          print("even");
     }
-       
 
+   /*    
+    Exercise 04 – Student Marks Calculator
+    A student has obtained the following marks:
+    - Mathematics: 85
+    - Science: 76
+    - English: 89
+    - ICT: 90
+    Your tasks:
+    1. Create four integer variables.
+    2. Calculate the total marks.
+    3. Calculate the average marks.
+    4. Print the total and average.
+    5. Find the remainder when the total is divided by 4.
+    */
+
+    print("----Exercise 04----");
+    int maths = 85;
+    int science = 76;
+    int english = 89;
+    int ICT = 90;
+
+    int total = maths + science + english + ICT;
+    double avg = total / 4;
+
+    print("Total = $total");
+    print("Avearge = $avg");
+    print("Remainder = ${total % 4}");
 
 
 
