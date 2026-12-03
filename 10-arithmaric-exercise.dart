@@ -1,0 +1,48 @@
+void main (){
+    /*
+    Exercise 01 – Basic Calculator
+
+    Create two integer variables:
+    - num1 = 25
+    - num2 = 5
+    Perform and print:
+    1. Addition
+    2. Subtraction
+    3. Multiplication
+    4. Division
+    5. Integer division
+    6. Modulus
+    */
+
+    print("----Exercise 01----");
+
+    int num1 = 25;
+    int num2 = 5;
+
+    print("Addition = ${num1 + num2}");
+    print("Subtraction = ${num1 - num2}");
+    print("Multipication = ${num1 * num2}");
+    print("Division = ${num1 / num2}");
+    print("Integer Division = ${num1 ~/ num2}");
+    print("Modulus = ${num1 % num2}");
+
+    /*
+    Exercise 02 – Understand Division
+    Create two integer variables:
+    - a = 17
+    - b = 4
+    Print the results of:
+    1. a / b
+    2. a ~/ b
+    3. a % b
+    Also print the data type of each result using runtimeType.
+    */
+
+    
+
+
+
+
+
+
+}
