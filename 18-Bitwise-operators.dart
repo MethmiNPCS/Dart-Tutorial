@@ -57,7 +57,14 @@ void main(){
     print("Bitwise XOR = ${a ^ b}");
 
     // Bitwise NOT
-    print("Bitwise NOT = ${a - b}");    
+    print("Bitwise NOT of a = ${~a} ");
+    print("Bitwise NOT of b = ${~b} ");      
+
+    // Left Shift
+    print("Left Shift of 'a' by 2 decimal points = ${a << 2}");
+
+    // Right Shift
+    print("Right Shift of 'b' by 4 decimal points = ${b >> 4}");
     
 
 
