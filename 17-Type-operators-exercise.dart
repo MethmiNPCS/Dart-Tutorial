@@ -1,3 +1,4 @@
+import 'dart:io';
 void main(){
 
     /*
@@ -34,6 +35,12 @@ void main(){
     Hint: Remember that stdin.readLineSync() returns a String or null. 
     It does not automatically convert numeric-looking input into an integer.
     */
+
+    stdout.write("Enter a value : ");
+    int value = int.parse(stdin.readLineSync()!);
+
+    print("Checks whether the input is a String : ${value is String}");
+    print("Checks whether the input is NOT an integer : ${value is! int}");
 
 
 }
