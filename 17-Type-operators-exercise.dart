@@ -22,5 +22,9 @@ void main(){
     String name = "Kavindu";
     bool isEmplyed = true;
 
+    print("Check whether age is an integer? ${age is int}");
+
     
+
+
 }
