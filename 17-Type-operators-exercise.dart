@@ -24,7 +24,16 @@ void main(){
 
     print("Check whether age is an integer? ${age is int}");
 
-    
+    /*
+    Exercise 02 – Identify User Input Type
+    Write a program that:
+    1. Asks the user to enter a value.
+    2. Reads the input using stdin.readLineSync().
+    3. Checks whether the input is a String.
+    4. Checks whether the input is NOT an integer.
+    Hint: Remember that stdin.readLineSync() returns a String or null. 
+    It does not automatically convert numeric-looking input into an integer.
+    */
 
 
 }
