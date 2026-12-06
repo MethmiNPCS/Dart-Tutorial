@@ -49,14 +49,14 @@ void main(){
 
         Object value = 100;
 
-        print(value is int);  -> Ans: 
-        print(value is double); -> Ans: 
-        print(value is! String); -> Ans: 
+        print(value is int);  -> Ans: True
+        print(value is double); -> Ans: False
+        print(value is! String); -> Ans: True
 
         value = "Dart";
 
-        print(value is String); -> Ans: 
-        print(value is! int); -> Ans: 
+        print(value is String); -> Ans: True
+        print(value is! int); -> Ans: True
 
     }
 
