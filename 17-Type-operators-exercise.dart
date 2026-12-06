@@ -42,5 +42,24 @@ void main(){
     print("Checks whether the input is a String : ${value is String}");
     print("Checks whether the input is NOT an integer : ${value is! int}");
 
+    /*
+    Exercise 03 – Challenge
+    Study the following code:
+    void main() {
 
+        Object value = 100;
+
+        print(value is int);  -> Ans: 
+        print(value is double); -> Ans: 
+        print(value is! String); -> Ans: 
+
+        value = "Dart";
+
+        print(value is String); -> Ans: 
+        print(value is! int); -> Ans: 
+
+    }
+
+    Without running the program, predict all five outputs.
+    */
 }
