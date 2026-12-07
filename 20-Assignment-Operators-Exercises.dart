@@ -20,6 +20,8 @@ void main(){
     Print the value after each operation.
     */
 
+    Print("---------------------Exercise 01---------------------");
+
     double number = 20;
 
     number += 10;
@@ -52,6 +54,8 @@ void main(){
 
     */
 
+    Print("---------------------Exercise 02---------------------");
+
     double balance = 10000;
 
     balance += 5000;
@@ -64,24 +68,32 @@ void main(){
     balance += bonus;
     print("Balance = $balance");
 
+    Print("---------------------Exercise 03---------------------");
+
+    /*
+    Exercise 03 - Shopping Cart
+
+    Create the following variables:
+        price = 2500
+        quantity = 3
+
+    Requirements:
+
+    1. Calculate the initial total.
+    2. Apply a discount of 500 using -=
+    3. Add a delivery fee of 350 using +=
+    4. Display the final amount.
+    */
+
+    double 
+
 }
 
 
-Exercise 03 - Shopping Cart
-
-Create the following variables:
-    price = 2500
-    quantity = 3
-
-Requirements:
-
-1. Calculate the initial total.
-2. Apply a discount of 500 using -=
-3. Add a delivery fee of 350 using +=
-4. Display the final amount.
 
 
---------------------------------------------------
+
+
 
 Exercise 04 - Null-aware Assignment
 
