@@ -97,6 +97,21 @@ void main(){
     total += 350;
     print("After delivery fee : $ total");
 
+    /*
+    Exercise 04 - Null-aware Assignment
+
+    Requirements:
+
+    1. Declare a nullable String variable named username.
+    2. Use ??= to assign "Guest" if username is null.
+    3. Print username.
+    4. Change username to "Chethya".
+    5. Use ??= again to assign "Student".
+    6. Print username again.
+
+    Predict the output before running the program.
+    */
+
 
 
 
@@ -108,21 +123,9 @@ void main(){
 
 
 
-Exercise 04 - Null-aware Assignment
-
-Requirements:
-
-1. Declare a nullable String variable named username.
-2. Use ??= to assign "Guest" if username is null.
-3. Print username.
-4. Change username to "Chethya".
-5. Use ??= again to assign "Student".
-6. Print username again.
-
-Predict the output before running the program.
 
 
---------------------------------------------------
+
 
 Exercise 05 - Predict the Output
 
@@ -140,6 +143,3 @@ d %= 3;
 
 Print all four variables.
 
-
-==================================================
-*/
