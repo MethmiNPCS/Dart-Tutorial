@@ -39,6 +39,8 @@ void main(){
     number %= 3;
     print("Number = $number");
 
+    Print("---------------------Exercise 02---------------------");
+
     /*
     Exercise 02 - Bank Account Balance
 
@@ -53,8 +55,6 @@ void main(){
     4. Print the balance after each transaction.
 
     */
-
-    Print("---------------------Exercise 02---------------------");
 
     double balance = 10000;
 
@@ -85,7 +85,20 @@ void main(){
     4. Display the final amount.
     */
 
-    double 
+    double price = 2500;
+    int quantity =3;
+
+    double total = price * quantity;
+    print("Intial total = $total");
+
+    total -= 500;
+    print("After discount : $total");
+
+    total += 350;
+    print("After delivery fee : $ total");
+
+
+
 
 }
 
