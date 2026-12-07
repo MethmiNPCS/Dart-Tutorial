@@ -112,7 +112,16 @@ void main(){
     Predict the output before running the program.
     */
 
+    String? username;
 
+    username ??= "Guest";
+    print("Assigned ${"Guest "} as the username : $username");
+
+    username ??= "Chethya";
+    print("Assigned ${"Chethya "} as the username : $username");
+
+    username ??= "Student";
+    print("Assigned ${"Student "} as the username : $username");
 
 
 }
