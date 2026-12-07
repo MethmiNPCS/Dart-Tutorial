@@ -16,4 +16,52 @@ void main(){
     */
 
     print("-------------Exercise 02------------");
+    /*
+    Problem statement:
+
+    Develop a university exam eligibility checking system.
+
+    A student is eligible to sit for an examination only if they satisfy the following conditions:
+    - Attendance must be at least 80%.
+    - Assignment marks must be at least 40.
+    - The student must have paid the examination fee.
+    Requirements:
+    1. Ask the user to enter attendance percentage.
+    2. Ask the user to enter assignment marks.
+    3. Ask whether the examination fee has been paid.
+    4. Use logical operators to determine eligibility.
+    5. Display the result.
+    Additional requirements:
+    - Check whether attendance is below 80%.
+    - Check whether the student has NOT paid the examination fee.
+    - Display appropriate messages for these situations.
+    */
+
+    print("-------------Exercise 03------------");
+    /*
+        Develop a basic online shopping checkout eligibility system.
+
+    A customer can place an order only if:
+    1. They are logged in.
+    2. Their shopping cart is NOT empty.
+    3. They have sufficient account balance OR they have selected Cash on Delivery (COD).
+    Additionally:
+    - Free delivery is available if the order amount is at least Rs. 5,000 OR the customer has a premium membership.
+    - The customer cannot place an order if their account is blocked.
+    Requirements:
+
+    Ask the user to enter:
+    - Login status (true/false).
+    - Cart status (true/false indicating whether the cart is empty).
+    - Account balance.
+    - Order amount.
+    - COD selection (true/false).
+    - Premium membership (true/false).
+    - Account blocked status (true/false).
+    Then determine:
+    1. Whether the customer can place the order.
+    2. Whether the customer qualifies for free delivery.
+    3. Whether the customer is allowed to proceed with checkout.
+    Display all results.
+    */
 }
