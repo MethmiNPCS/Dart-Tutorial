@@ -126,29 +126,3 @@ void main(){
 
 }
 
-
-
-
-
-
-
-
-
-
-
-Exercise 05 - Predict the Output
-
-Without running the code, predict the final values.
-
-int a = 10;
-int b = 20;
-int c = 15;
-int d = 7;
-
-a += 5;
-b -= 10;
-c *= 2;
-d %= 3;
-
-Print all four variables.
-
