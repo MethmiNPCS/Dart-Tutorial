@@ -1,24 +1,25 @@
+void main(){
+    /*
+    ==================================================
+    EXERCISES - ASSIGNMENT OPERATORS
+    ==================================================
 
-/*
-==================================================
-EXERCISES - ASSIGNMENT OPERATORS
-==================================================
+    Exercise 01 - Basic Assignment Operations
 
-Exercise 01 - Basic Assignment Operations
+    Create an integer variable:
+        number = 20
 
-Create an integer variable:
-    number = 20
+    Perform the following operations in order:
 
-Perform the following operations in order:
+    1. Add 10 using +=
+    2. Subtract 5 using -=
+    3. Multiply by 2 using *=
+    4. Perform integer division by 5 using ~/=
+    5. Find the remainder when divided by 3 using %=
 
-1. Add 10 using +=
-2. Subtract 5 using -=
-3. Multiply by 2 using *=
-4. Perform integer division by 5 using ~/=
-5. Find the remainder when divided by 3 using %=
-
-Print the value after each operation.
-
+    Print the value after each operation.
+    */
+}
 
 --------------------------------------------------
 
