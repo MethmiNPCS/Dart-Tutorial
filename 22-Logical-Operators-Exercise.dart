@@ -57,6 +57,30 @@ void main(){
     - Display appropriate messages for these situations.
     */
 
+    stdout.write("Enter Attendance percentage : ");
+    double attendance = double.parse(stdin.readLineSync()!);
+
+    stdout.write("Enter Assignemnt Marks : ");
+    double assignmentMark = double.parse(stdin.readLineSync()!);  
+
+    stdout.write("Is examination fee paid? (yes/no) :");
+    bool isPaid = stdin.readLineSync()!.toLowerCase() == "yes";
+
+    // Deciding the result
+    if(attendance >= 80 && assignmentMark >= 40 && isPaid){
+        print("ELIGIBLE");
+    }else{
+        print("NOT ELIGIBLE");
+    }
+
+    if(attendance < 80){
+        print("Attendance is below 80%");
+    }
+
+    if(!isPaid){
+        print("Please pay the Examination fee");
+    }
+
     print("-------------Exercise 03------------");
     /*
         Develop a basic online shopping checkout eligibility system.
@@ -84,4 +108,48 @@ void main(){
     3. Whether the customer is allowed to proceed with checkout.
     Display all results.
     */
+
+    stdout.write("Enter login status (logged in / logged out): ");
+    bool isLoggedIn = stdin.readLineSync()!.toLowerCase() == "logged in";
+
+    stdout.write("Enter Cart status (empty / not empty): ");
+    bool empty = stdin.readLineSync()!.toLowerCase() == "empty";
+
+    stdout.write("Enter Account Balance : ");
+    double accountBalance = double.parse(stdin.readLineSync()!);
+
+    stdout.write("Enter order amount : ");
+    double orderAmount = double.parse(stdin.readLineSync()!);
+
+    stdout.write("Cash on Delivery? (yes/no) : ");
+    bool isCOD = stdin.readLineSync()!.toLowerCase() == "yes";
+
+    stdout.write("Do you have premium membership? (yes/no) : ");
+    bool hasPremiumMembership = stdin.readLineSync()!.toLowerCase() == "yes";
+
+    stdout.write("Account blocked status? (active / blocked) : ");
+    String accountStatus = stdin.readLineSync()!.toLowerCase();
+
+    // Decisin Making
+    bool canCheckout = isLoggedIn && 
+                        !empty && 
+                        (accountBalance >= orderAmount || isCOD) && 
+                        accountStatus == "active";
+
+
+    bool freeDelivary = orderAmount >= 5000 || 
+                        hasPremiumMembership;
+
+    if(canCheckout){
+        print("Eligible to Checkout");
+
+    }else{
+        print("Not eligible to checkout");
+    }
+
+    if(freeDelivary){
+        print("Free delivery is avaible");
+    }
+
+
 }
