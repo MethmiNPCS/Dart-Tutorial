@@ -1,3 +1,4 @@
+import 'dart:io';
 void main(){
 
     print("-------------Exercise 01------------");
@@ -11,9 +12,28 @@ void main(){
     3. Check the following conditions:
     - A person gets a discount if they are under 18 OR they are a student.
     - A person is eligible for an adult movie if they are 18 or older.
-    - Use the NOT operator to check whether the person is NOT a student.
     4. Display all three results.
     */
+
+    stdout.write("Enter your age : ");
+    int age = int.parse(stdin.readLineSync()!);
+
+    stdout.write("Are you student (Yes/No) : ");
+    bool isStudent = stdin.readLineSync()!.toLowerCase() == "yes";
+    // Suppose the user enters Yes.
+    // toLowerCase() converts it to "yes".
+    // "yes" == "yes" returns true.
+    // Therefore, isStudent becomes true.
+    // If the user enters No, isStudent becomes false.
+
+    if(age < 18 || isStudent){
+        print("Eligible for discount");
+    }
+    
+    if(age >= 18){
+        print("Eligible for adult movie");
+    }
+
 
     print("-------------Exercise 02------------");
     /*
