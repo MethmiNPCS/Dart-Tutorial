@@ -20,7 +20,7 @@ void main(){
     Print the value after each operation.
     */
 
-    int number = 20;
+    double number = 20;
 
     number += 10;
     print("Number = $number");
@@ -52,7 +52,17 @@ void main(){
 
     */
 
-    
+    double balance = 10000;
+
+    balance += 5000;
+    print("Balance = $balance");
+
+    balance -= 2000;
+    print("Balance = $balance");
+
+    double bonus = balance * (10 / 100);
+    balance += bonus;
+    print("Balance = $balance");
 
 }
 
