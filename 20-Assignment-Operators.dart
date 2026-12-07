@@ -37,24 +37,25 @@ void main(){
     number %= 3;
     print("Number = $number");
 
+    /*
+    Exercise 02 - Bank Account Balance
+
+    Create a variable:
+        balance = 10000
+
+    Requirements:
+
+    1. Deposit 5000 using +=
+    2. Withdraw 2000 using -=
+    3. Apply a 10% bonus using *=
+    4. Print the balance after each transaction.
+
+    */
+
+    
+
 }
 
---------------------------------------------------
-
-Exercise 02 - Bank Account Balance
-
-Create a variable:
-    balance = 10000
-
-Requirements:
-
-1. Deposit 5000 using +=
-2. Withdraw 2000 using -=
-3. Apply a 10% bonus using *=
-4. Print the balance after each transaction.
-
-
---------------------------------------------------
 
 Exercise 03 - Shopping Cart
 
