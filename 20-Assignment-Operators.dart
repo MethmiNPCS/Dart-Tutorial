@@ -19,6 +19,24 @@ void main(){
 
     Print the value after each operation.
     */
+
+    int number = 20;
+
+    number += 10;
+    print("Number = $number");
+
+    number -= 5;
+    print("Number = $number");
+
+    number *= 2;
+    print("Number = $number");
+
+    number ~/= 5;
+    print("Number = $number");
+
+    number %= 3;
+    print("Number = $number");
+
 }
 
 --------------------------------------------------
