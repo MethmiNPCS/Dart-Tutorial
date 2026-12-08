@@ -39,8 +39,6 @@ void main(){
     print("Result : $result");
     print("Grade : $grade");
 
-
-
     print("---------------Exrercise 02--------------------");
     /*
     Develop a simple user profile display system.
@@ -53,6 +51,7 @@ void main(){
     - Email address (can be empty).
     - Age (can be empty).
     - Account status (active/inactive).
+
     2. Use the null-coalescing operator (??) to handle missing information:
     - Missing username → "Guest"
     - Missing email → "Not Provided"
@@ -63,6 +62,28 @@ void main(){
     4. Display the complete user profile.    
     */
 
+    stdout.write("Enter username : ");
+    String? username = stdin.readLineSync();
 
+    stdout.write("Enter email : ");
+    String? email = stdin.readLineSync();    
+
+    stdout.write("Enter age : ");
+    String? age = stdin.readLineSync();
+
+    stdout.write("Enter Account Status (active/inactive) : ");
+    String? accountStatus = stdin.readLineSync();
+
+    String displayUserName = username ?? "Guest";
+    String displayEmail = email ?? "Not provided";
+    String displayAge = age ?? "Not specified";
+
+    String displayAccountStatus = accountStatus == "active" ? "Accout is Active" : "Account is inactive";
+
+    print("--User profile--");
+    print("User name : $displayUserName");
+    print("Email : $displayEmail");
+    print("Age : $displayAge");
+    print("Account status : $displayAccountStatus");
 
 }
