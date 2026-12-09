@@ -1,0 +1,25 @@
+
+/*
+WHILE - EXERCISE 03
+Bank Account Balance
+
+Assume an initial bank balance of Rs. 10000.
+
+Display a menu repeatedly:
+
+1. Deposit
+2. Withdraw
+3. Check Balance
+4. Exit
+
+Requirements:
+- Deposit: Add money to the balance.
+- Withdraw: Subtract money if sufficient funds exist.
+- Check Balance: Display current balance.
+- Exit: Stop the program.
+- Reject negative or zero deposit/withdrawal amounts.
+- Reject withdrawals greater than the balance.
+
+Use a while loop to keep displaying the menu.
+Use if-else or switch for menu options.
+*/
