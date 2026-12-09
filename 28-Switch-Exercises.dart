@@ -1,3 +1,4 @@
+import 'dart:io';
 void main(){
     print("--------Ex 01----------");
 
@@ -46,5 +47,18 @@ void main(){
     Result: 4.0
     */
 
+    // Getting user inputs
+    stdout.write("First number : ");
+    double firstNumber = double.parse(stdin.readLineSync()!);
+
+    stdout.write("Operator : ");
+    String? operator_ = stdin.readLineSync();
+
+    stdout.write("Second number : ");
+    double secondNumber = double.parse(stdin.readLineSync()!);
+
     
+
+
+
 }
