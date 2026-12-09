@@ -225,5 +225,88 @@ void main (){
     ================================================================================
     */
 
+    print("------------Exercise 03--------------");
+
+    /*
+    ================================================================================
+    EXERCISE 04 - HOSPITAL PATIENT MANAGEMENT SYSTEM
+    Topic: Conditional Statements
+    Difficulty: HARD
+    ================================================================================
+
+    Problem Statement:
+
+    Develop a hospital patient management system that determines the priority
+    level of a patient based on their medical condition.
+
+    Requirements:
+
+    1. Ask the patient to enter:
+    - Patient name
+    - Age
+    - Body temperature (Celsius)
+    - Heart rate (BPM)
+    - Oxygen saturation percentage
+    - Whether the patient has breathing difficulties (Yes/No)
+
+    2. Emergency Assessment:
+
+    FIRST PRIORITY:
+
+    If the patient has breathing difficulties OR oxygen saturation
+    is below 90%:
+
+        Display "CRITICAL - Immediate medical attention required".
+
+    SECOND PRIORITY:
+
+    Otherwise, if:
+        Oxygen saturation is below 95%
+        OR temperature is above 39°C
+        OR heart rate is above 120 BPM:
+
+        Display "HIGH PRIORITY - Urgent medical assessment required".
+
+    THIRD PRIORITY:
+
+    Otherwise, if:
+        Temperature is above 38°C
+        OR heart rate is above 100 BPM:
+
+        Display "MEDIUM PRIORITY - Medical assessment required".
+
+    NORMAL:
+
+    Otherwise:
+
+        Display "NORMAL - No immediate warning indicators".
+
+    3. Additional Age Assessment:
+
+    - If age is below 12, display "Paediatric Patient".
+    - If age is 12 or above and below 60, display "Adult Patient".
+    - If age is 60 or above, display "Senior Patient".
+
+    4. Display:
+    - Patient name
+    - Patient age category
+    - Temperature
+    - Heart rate
+    - Oxygen saturation
+    - Emergency priority level
+
+    IMPORTANT:
+    - Use if-else if-else for emergency priority classification.
+    - Use nested if statements for additional patient classification.
+    - Use logical operators (&&, ||, !) where necessary.
+    - Do not use ternary operators.
+
+    NOTE:
+    This is a programming exercise using simplified example thresholds.
+    It is NOT a clinically validated medical triage system.
+
+    ================================================================================
+    */
+
 
 }
