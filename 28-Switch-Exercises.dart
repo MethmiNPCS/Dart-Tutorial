@@ -57,7 +57,25 @@ void main(){
     stdout.write("Second number : ");
     double secondNumber = double.parse(stdin.readLineSync()!);
 
-    
+    double result;
+
+    switch(operator_){
+        case + : {
+            result = firstNumber + secondNumber;
+        }
+        case - : {
+            result = firstNumber - secondNumber;
+        }
+        case * : {
+            result = firstNumber * secondNumber;
+        }
+        case / : {
+            result = firstNumber / secondNumber;
+        }
+        case % : {
+            result = firstNumber % secondNumber;
+        }
+    }
 
 
 
