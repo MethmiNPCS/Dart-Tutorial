@@ -142,6 +142,88 @@ void main (){
 
     ================================================================================
     */
+     
+     print("------------Exercise 03--------------");
+
+
+    /*
+    ================================================================================
+    EXERCISE 03 - E-COMMERCE ORDER MANAGEMENT SYSTEM
+    Topic: Conditional Statements
+    Difficulty: HARD
+    ================================================================================
+
+    Problem Statement:
+
+    Develop an e-commerce order processing system.
+
+    Requirements:
+
+    1. Ask the customer to enter:
+    - Customer name
+    - Total order amount (LKR)
+    - Customer membership (Regular / Silver / Gold)
+    - Payment method (Card / Bank Transfer / Cash on Delivery)
+    - Whether the delivery address is verified (Yes/No)
+
+    2. Order Validation:
+
+    - If the order amount is less than or equal to zero:
+        Display "Invalid order amount".
+
+    - Otherwise, check the customer's membership.
+
+    3. Discounts:
+
+    Regular Member:
+        Order >= Rs. 10,000 -> 5% discount
+        Otherwise -> No discount
+
+    Silver Member:
+        Order >= Rs. 10,000 -> 10% discount
+        Otherwise -> 5% discount
+
+    Gold Member:
+        Order >= Rs. 10,000 -> 15% discount
+        Otherwise -> 10% discount
+
+    4. Delivery Charges:
+
+    After calculating the discount:
+
+    Final order amount >= Rs. 15,000 -> Free Delivery
+    Otherwise -> Rs. 500 Delivery Charge
+
+    5. Payment Validation:
+
+    - Card and Bank Transfer are accepted.
+    - Cash on Delivery is accepted only if the order amount
+        BEFORE delivery charges is less than or equal to Rs. 25,000.
+
+    6. Final Order Approval:
+
+    An order can be confirmed only if:
+    - The order amount is valid.
+    - The delivery address is verified.
+    - The payment method is accepted.
+
+    7. Display:
+    - Customer name
+    - Membership
+    - Original order amount
+    - Discount percentage
+    - Discount amount
+    - Delivery charge
+    - Final payable amount
+    - Order confirmation status
+
+    IMPORTANT:
+    - Use nested if statements for order validation and payment approval.
+    - Use if-else if-else for membership discounts.
+    - Do not use ternary operators.
+
+    ================================================================================
+    */
 
 
 }
