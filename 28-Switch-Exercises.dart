@@ -54,8 +54,16 @@ void main(){
     stdout.write("Operator : ");
     String? operator_ = stdin.readLineSync();
 
+    if(!('+' || '-' || '*' || '/' || '%')){
+        print("Invalid operator");
+    }
+
     stdout.write("Second number : ");
     double secondNumber = double.parse(stdin.readLineSync()!);
+
+    if(secondNumber == 0){
+        print("Cannot divide by 0");
+    }
 
     double result;
 
@@ -77,6 +85,7 @@ void main(){
         }
     }
 
+    print("$firstNumber $operator_ $secondNumber = $result");
 
 
 }
