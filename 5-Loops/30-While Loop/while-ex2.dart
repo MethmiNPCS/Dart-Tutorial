@@ -14,3 +14,41 @@ Number Guessing Game
 
 Use a while loop.
 */
+
+import 'dart:io';
+void main(){
+
+   // Setting secret number
+   int secretNumber = 100;
+   int userInput = 0;
+   int attemptCounter = 0;
+
+   while(secretNumber != userInput){
+      print("Secret Number has 3 numbers");
+      stdout.write("Guess the secret number : ");
+      userInput = int.parse(stdin.readLineSync()!);
+      attemptCounter++;
+
+      // Correct Geuss
+      if(secretNumber == userInput){
+         print("Correct Guess!!!");
+         print("Number of attemps : $attemptCounter");
+      }
+
+      // Too High Guess
+      if(userInput > secretNumber){
+         print("Guess is Too High!!");
+         print("Number of attemps : $attemptCounter");
+         print("Try again!!");
+         print("");
+      }
+
+      // Too Low Guess
+      if(userInput < secretNumber){
+         print("Guess is Too Low!!");
+         print("Number of attemps : $attemptCounter");
+         print("Try again!!");
+         print("");
+      }
+   }
+}
