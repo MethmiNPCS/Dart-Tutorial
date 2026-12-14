@@ -52,7 +52,7 @@ void main(){
         }else if(action == 3){
             print("Youse current bank balance = Rs.$balance");
         }else if(action == 4){
-
+            continue;
         }
     }
 
