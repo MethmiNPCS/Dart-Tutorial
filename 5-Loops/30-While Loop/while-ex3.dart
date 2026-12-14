@@ -29,13 +29,15 @@ import 'dart:io';
 void main(){
 
     double balance = 10000;
+    bool isRunning = true;
 
-    while(true){
-        print(" 
+    while(isRunning){
+        print("""
                 1. Deposit
                 2. Withdraw
                 3. Check Balance
-                4. Exit");
+                4. Exit          
+            """);
 
         stdout.write("Choose an action to continue : ");
         int action = int.parse(stdin.readLineSync()!);
@@ -49,7 +51,9 @@ void main(){
                     print("Invalid Deposit Amount! Please Try again!");
                 }else{
                     balance += deposit_amount;
-                } 
+                    print("Current Bank Balance = Rs.$balance");
+                }
+                break; 
             }
             case 2 : {
                 stdout.write("Enter withdrawal amount : Rs.");
@@ -57,19 +61,28 @@ void main(){
 
                 if(withdrawal_amount <= 0){
                     print("Invalid withdrawal amount! Try again!!");
-                }else if(withdrawal_amount < balance){
+                }else if(balance <  withdrawal_amount){
                     print("Invalid withdrawal amount! Try again!!");
                 }else{
                     balance -= withdrawal_amount;
-                }                
+                    print("Current Bank Balance = Rs.$balance");
+                }  
+                break;              
             }
             case 3 : {
                 print("Youse current bank balance = Rs.$balance");
+                break;
             }
             case 4 : {
-            print("Thank you for using our banking service!");
-            break;
+                print("Thank you for using our banking service!");
+                isRunning = false;
+                break;
             }
+            default:{
+                print("Invalid menu option! Please try again!");
+                break;
+            }
+        }
     }
 
 }
