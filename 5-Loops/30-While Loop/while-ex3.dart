@@ -28,7 +28,7 @@ import 'dart:io';
 
 void main(){
 
-    double initial_bank_balance = 10000;
+    double balance = 10000;
 
     while(true){
         print(" 
@@ -41,13 +41,16 @@ void main(){
         int action = int.parse(stdin.readLineSync()!);
 
         if(action == 1){
+            stdout.write("Enter deposit amount : Rs.");
+            double deposit_amount = double.parse(stdin.readLineSync()!);
+            balance =+ deposit_amount;
 
         }else if (action == 2){
 
         }else if(action == 3){
 
         }else if(action == 4){
-            
+
         }
     }
 
