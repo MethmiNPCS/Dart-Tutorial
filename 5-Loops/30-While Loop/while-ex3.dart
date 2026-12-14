@@ -43,16 +43,17 @@ void main(){
         if(action == 1){
             stdout.write("Enter deposit amount : Rs.");
             double deposit_amount = double.parse(stdin.readLineSync()!);
-            balance =+ deposit_amount;
+            balance += deposit_amount;
 
         }else if (action == 2){
             stdout.write("Enter withdrawal amount : Rs.");
             double withdrawal_amount = double.parse(stdin.readLineSync()!);
-            balance =+ withdrawal_amount;
+            balance -= withdrawal_amount;
         }else if(action == 3){
             print("Youse current bank balance = Rs.$balance");
         }else if(action == 4){
-            continue;
+            print("Thank you for using our banking service!");
+            break;
         }
     }
 
