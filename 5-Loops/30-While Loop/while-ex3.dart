@@ -50,7 +50,7 @@ void main(){
             double withdrawal_amount = double.parse(stdin.readLineSync()!);
             balance =+ withdrawal_amount;
         }else if(action == 3){
-
+            print("Youse current bank balance = Rs.$balance");
         }else if(action == 4){
 
         }
