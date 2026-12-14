@@ -39,6 +39,16 @@ void main(){
 
         stdout.write("Choose an action to continue : ");
         int action = int.parse(stdin.readLineSync()!);
+
+        if(action == 1){
+
+        }else if (action == 2){
+
+        }else if(action == 3){
+
+        }else if(action == 4){
+            
+        }
     }
 
 }
