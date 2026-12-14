@@ -23,3 +23,15 @@ Requirements:
 Use a while loop to keep displaying the menu.
 Use if-else or switch for menu options.
 */
+
+import 'dart:io';
+
+void main(){
+
+    double initial_bank_balance = 10000;
+
+    while(true){
+        
+    }
+
+}
