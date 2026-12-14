@@ -44,6 +44,7 @@ void main(){
             case 1 :{
                 stdout.write("Enter deposit amount : Rs.");
                 double deposit_amount = double.parse(stdin.readLineSync()!);
+
                 if(deposit_amount <= 0){
                     print("Invalid Deposit Amount! Please Try again!");
                 }else{
@@ -53,7 +54,14 @@ void main(){
             case 2 : {
                 stdout.write("Enter withdrawal amount : Rs.");
                 double withdrawal_amount = double.parse(stdin.readLineSync()!);
-                balance -= withdrawal_amount;
+
+                if(withdrawal_amount <= 0){
+                    print("Invalid withdrawal amount! Try again!!");
+                }else if(withdrawal_amount < balance){
+                    print("Invalid withdrawal amount! Try again!!");
+                }else{
+                    balance -= withdrawal_amount;
+                }                
             }
             case 3 : {
                 print("Youse current bank balance = Rs.$balance");
