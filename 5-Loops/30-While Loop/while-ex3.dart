@@ -46,7 +46,9 @@ void main(){
             balance =+ deposit_amount;
 
         }else if (action == 2){
-
+            stdout.write("Enter withdrawal amount : Rs.");
+            double withdrawal_amount = double.parse(stdin.readLineSync()!);
+            balance =+ withdrawal_amount;
         }else if(action == 3){
 
         }else if(action == 4){
