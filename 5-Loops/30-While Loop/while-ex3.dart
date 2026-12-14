@@ -31,6 +31,12 @@ void main(){
     double initial_bank_balance = 10000;
 
     while(true){
+        print(" Choose an action to continue
+                1. Deposit
+                2. Withdraw
+                3. Check Balance
+                4. Exit");
+
         
     }
 
