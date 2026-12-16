@@ -25,3 +25,21 @@ number ~/ 10
 
 Handle the input 0 separately.
 */
+
+import 'dart:io';
+void main(){
+
+   // Get user inputs
+   stdout.write("Enter a postive integer : ");
+   int integer = int.parse(stdin.readLineSync()!);
+
+   // Lengeth of the integer
+   int length = integer.length;
+
+   List<int> numbers = [];
+
+   // While loop
+   while(length){
+      numbers.add();
+   }
+}
