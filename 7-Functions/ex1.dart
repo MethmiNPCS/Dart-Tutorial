@@ -54,7 +54,29 @@ and observe how the output changes.
 
 ==================================================
 */
+void displayWelcome(){
+    print("Welcome to Dart Programming!");
+    print("Let's start learning functions");
+}
+
+void displayStudentDetails(){
+    print("""
+    Name : Chethya Methmi
+    University : SLIIT
+    Degree : Specialising in Software Engineering
+    """);
+}
+
+void displayMotivation(){
+    print("Hard work pays off!");
+}
+
 
 void main(){
+
+    displayWelcome();
+    displayStudentDetails();
+    displayMotivation();
+
 
 }
