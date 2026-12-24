@@ -16,3 +16,37 @@ Use:
 - stdin.readLineSync()
 - Appropriate variables
 */
+
+import 'dart:io';
+void main(){
+
+   List<double> marks = [];
+   double total = 0;
+
+   // Get inputs
+   for(int i = 1; i <= 5; i++){
+      stdout.write("Enter mark od subject $i : ");
+      double mark = double.parse(stdin.readLineSync()!);
+
+      // Saving all marks just in case
+      marks.add(mark);
+
+      // Calculate the total
+      total = total + mark;
+   }
+
+   // Calculate the average
+   double average = total / 5;
+
+   // Display total and average
+   print("Total = $total");
+   print("Average = $average");
+
+   if(average >= 50){
+      print("Pass");
+   }else{
+      print("Fail");
+   }
+
+   
+}
