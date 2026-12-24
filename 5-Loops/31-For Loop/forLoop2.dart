@@ -20,3 +20,19 @@ Ending multiplier: 12
 
 Generate the table from 7 x 1 to 7 x 12.
 */
+
+import 'dart:io';
+void main(){
+
+   // Getting user inputs
+   stdout.write("Enter a number : ");
+   int x = int.parse(stdin.readLineSync()!);
+   stdout.write("Enter ending multiplier : ");
+   int y = int.parse(stdin.readLineSync()!);
+
+   for (int i = 1; i <= y; i++){
+      int answer = x * i;
+      print("$x x $i = $answer");
+   }
+
+}
