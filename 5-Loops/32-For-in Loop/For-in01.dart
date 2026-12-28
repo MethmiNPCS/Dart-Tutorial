@@ -47,8 +47,4 @@ void main(){
     print("Lowest = $lowest");
     print("Number of products cost more than Rs.2000 : $greaterThan2000");
 
-
-
-
-
 }
