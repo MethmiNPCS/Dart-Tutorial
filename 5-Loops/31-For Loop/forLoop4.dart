@@ -23,3 +23,31 @@ Use a Boolean variable to track whether
 the number is prime.
 Handle numbers less than 2.
 */
+
+import 'dart:io';
+void main(){
+
+   // Get user inputs
+   stdout.write("Enter a positive integer : ");
+   int number = int.parse(stdin.readLineSync()!);
+
+   bool isPrime = true;
+
+   // Handling numbers less than 2
+   if(number < 2){
+      isPrime = false;
+   }
+
+   for(int i = 2; i <= (number - 1); i++){
+      if(number % i == 0){
+         isPrime = false;
+      }
+   }
+   
+   if(isPrime){
+      print("Prime Number");
+   }else{
+      print("Not a Prime NUmber");
+   }
+
+}
