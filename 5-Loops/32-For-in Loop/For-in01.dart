@@ -16,3 +16,39 @@ Example:
 
 Use a List and a for-in loop.
 */
+
+void main(){
+
+    List<double> prices = [1500, 2500, 800, 1200, 3500, 500, 2000, 1000];
+    double total = 0;
+    double highest = prices[0];
+    double lowest = prices[0];
+    int greaterThan2000 = 0;
+
+    for (double price in prices){
+        total = total + price;
+
+        if(price > highest){
+            highest = price;
+        }
+
+        if(price < lowest){
+            lowest = price;
+        }
+
+        if(price > 2000){
+            greaterThan2000++;
+        }
+
+    }
+
+    print("Total = $total");
+    print("Highest Price = $highest");
+    print("Lowest = $lowest");
+    print("Number of products cost more than Rs.2000 : $greaterThan2000");
+
+
+
+
+
+}
