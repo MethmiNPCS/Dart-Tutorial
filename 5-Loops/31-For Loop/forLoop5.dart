@@ -22,3 +22,45 @@ Student Attendance Report
 
 Use a for loop and if-else conditions.
 */
+
+import 'dart:io';
+void main(){
+
+   // Get user inputs
+   stdout.write("Enter number of students in the class : ");
+   int numOfStudents = int.parse(stdin.readLineSync()!);
+   int daysAttended = 0;
+   double attendancePercentage = 0;
+   int eligibleStudents = 0;
+   int warningStudents = 0;
+   int notEligibleStudents = 0;
+
+
+   for(int i = 1; i <= numOfStudents; i++){
+      print("Student $i");
+      stdout.write("Number of Days attented : ");
+      daysAttended = int.parse(stdin.readLineSync()!);
+
+      // Calculate attendance percentage
+      attendancePercentage = (daysAttended / 30) * 100;
+      print("Attendence Percentage : $attendancePercentage%");
+
+      // Classification
+      if(attendancePercentage >= 80){
+         print("Eligible");
+         eligibleStudents++;
+      }else if(attendancePercentage >= 60){
+         print("Warning");
+         warningStudents++;
+      }else{
+         print("Not  Eligible");
+         notEligibleStudents++;
+      }
+
+   }
+
+   print("Total Eligible Students : $eligibleStudents");
+   print("Total Warning Students : $warningStudents");
+   print("Total Not Eligible Students : $notEligibleStudents");
+
+}
