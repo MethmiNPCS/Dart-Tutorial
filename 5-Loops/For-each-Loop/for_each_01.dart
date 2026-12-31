@@ -47,12 +47,14 @@ void main(){
    int positiveCount = 0;
    int negativeCount = 0;
    int zeroCount = 0;
+   int positiveSum = 0;
 
    // Iterate through numbers
-   numbers.forEach(number){
+   numbers.forEach((number){
       if(number > 0){
          numberType = "Positive Number";
          positiveCount++;
+         positiveSum = positiveSum + number;
       }else if(number < 0){
          numberType = "Negative Number";
          negativeCount++;
@@ -61,13 +63,14 @@ void main(){
          zeroCount++;
       }
 
-      print("{$number} is a $numberType");
-   }
-
+      print("$number is a $numberType");
+   });
+   
    print("----Summary----");
    print("Total positive numbers = $positiveCount");
    print("Total negative numbers = $negativeCount");
    print("Total Zeros = $zeroCount");
+   print("Sum of positive numbers = $positiveSum");
 
 }
 
