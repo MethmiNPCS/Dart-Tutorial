@@ -38,3 +38,40 @@ Requirements:
 
 Do not use for-in or traditional for loops.
 */
+
+void main(){
+
+   // Create a List
+   List<int> numbers = [12, 5, 0, -3, 18, 7, -10, 20, 0, 9];
+   String numberType = " ";
+
+   // Iterate through numbers
+   numbers.forEach(number){
+      if(number > 0){
+         numberType = "Positive Number";
+      }else if(number < 0){
+         numberType = "Negative Number";
+      }else{
+         numberType = "Zero";
+      }
+   }
+
+   
+
+
+
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
