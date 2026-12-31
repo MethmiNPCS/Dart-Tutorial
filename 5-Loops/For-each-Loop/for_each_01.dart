@@ -44,19 +44,29 @@ void main(){
    // Create a List
    List<int> numbers = [12, 5, 0, -3, 18, 7, -10, 20, 0, 9];
    String numberType = " ";
+   int positiveCount = 0;
+   int negativeCount = 0;
+   int zeroCount = 0;
 
    // Iterate through numbers
    numbers.forEach(number){
       if(number > 0){
          numberType = "Positive Number";
+         positiveCount++;
       }else if(number < 0){
          numberType = "Negative Number";
+         negativeCount++;
       }else{
          numberType = "Zero";
+         zeroCount++;
       }
+
+      print("{$number} is a $numberType");
    }
 
-   
+
+
+
 
 
 
