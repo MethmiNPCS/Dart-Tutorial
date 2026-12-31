@@ -64,12 +64,10 @@ void main(){
       print("{$number} is a $numberType");
    }
 
-
-
-
-
-
-
+   print("----Summary----");
+   print("Total positive numbers = $positiveCount");
+   print("Total negative numbers = $negativeCount");
+   print("Total Zeros = $zeroCount");
 
 }
 
