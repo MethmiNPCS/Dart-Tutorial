@@ -46,3 +46,21 @@ Requirements:
 
 Do not use for-in or traditional for loops.
 */
+
+void main(){
+
+   // Create a List
+   List<String> = ["Amali", "Kasun", "Nimal", "Anushka","Saman", "Tharushi", "Kavindu", "Ishara"];
+
+   
+
+
+
+
+
+
+
+
+
+
+}
