@@ -1,4 +1,4 @@
-// Function types 03 - With Parameter and With Return Type
+// Function types 03 - No Parameter and With Return Type
 
 String printName(){
     return "Chethya Methmi";
