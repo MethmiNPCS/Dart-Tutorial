@@ -1,4 +1,4 @@
-// Default parameters - Used when there are common va;ues for all
+// Default parameters - Used when there are common values for all
 
 void welcome(String name, [String title = "Mr/Ms"]){
     print("Hello $title $name! You are warmly welcome!");
